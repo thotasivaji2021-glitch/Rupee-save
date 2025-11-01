@@ -1,0 +1,62 @@
+.about-page {
+  font-family: "Poppins", sans-serif;
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  color: #333;
+  line-height: 1.8;
+}
+
+.about-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.about-header h1 {
+  font-size: 2.5rem;
+  color: #3951ba;
+  margin-bottom: 15px;
+}
+
+.about-header p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.about-section {
+  margin-bottom: 50px;
+}
+
+.about-section h2 {
+  color: #3951ba;
+  margin-bottom: 15px;
+  font-size: 1.6rem;
+  border-left: 4px solid #ffcc00;
+  padding-left: 10px;
+}
+
+.about-section p {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.about-section ul {
+  
+  margin-left: 25px;
+  
+}
+
+@media (max-width: 768px) {
+  .about-page {
+    padding: 40px 15px;
+  }
+
+  .about-header h1 {
+    font-size: 2rem;
+  }
+
+  .about-section h2 {
+    font-size: 1.4rem;
+  }
+}

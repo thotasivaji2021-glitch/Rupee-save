@@ -1,0 +1,81 @@
+/* Container styling */
+.terms-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+}
+
+/* Title styling */
+.terms-title {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+/* Last updated text */
+.last-updated {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #777;
+  margin-bottom: 40px;
+}
+
+/* Section styling */
+.terms-section {
+  margin-bottom: 30px;
+}
+
+/* Section headings */
+.terms-section h2 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+/* Links styling */
+.terms-section a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.terms-section a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .terms-container {
+    padding: 30px 15px;
+  }
+
+  .terms-title {
+    font-size: 1.8rem;
+  }
+
+  .terms-section h2 {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .terms-container {
+    padding: 20px 10px;
+  }
+
+  .terms-title {
+    font-size: 1.5rem;
+  }
+
+  .terms-section h2 {
+    font-size: 1.1rem;
+  }
+
+  .terms-section p {
+    font-size: 0.95rem;
+  }
+}

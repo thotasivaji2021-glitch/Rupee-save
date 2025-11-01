@@ -1,0 +1,180 @@
+/* 🌈 General Page Setup */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  
+  color: #222;
+  min-height: 100vh;
+}
+
+/* 🏠 Main Heading */
+.heading {
+  text-align: center;
+  color: #0d47a1;
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-top: 40px;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* 📚 About Section */
+.About {
+  background-color: rgba(255, 255, 255, 0.9);
+  max-width: 900px;
+  margin: 40px auto;
+  border-radius: 20px;
+  line-height: 1.6;
+}
+
+.About h1 {
+  color: #0d47a1;
+  font-size: 2rem;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #0d47a1;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.About p {
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+/* 🔹 Flex Container for Cards */
+.top {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+/* 🔸 Button-Like Boxes */
+.left,
+.right,
+.b1,
+.b2 {
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.3rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  text-align: center;
+  padding: 10px;
+}
+
+/* 🎨 Hover Effect */
+.left:hover,
+.right:hover,
+.b1:hover,
+.b2:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25);
+  background: #0d47a1;
+  color: white;
+}
+
+/* 🔗 Links Styling */
+a {
+  text-decoration: none;
+  color: #0d47a1;
+  font-size: 1.3rem;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #ffffff;
+}
+
+/* 📱 Responsive Design */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .heading {
+    font-size: 2.4rem;
+  }
+
+  .About {
+    padding: 25px 30px;
+  }
+
+  .left,
+  .right,
+  .b1,
+  .b2 {
+    width: 260px;
+    height: 140px;
+    font-size: 1.2rem;
+  }
+
+  .top {
+    gap: 35px;
+  }
+}
+
+/* Mobile Devices */
+@media (max-width: 768px) {
+  .heading {
+    font-size: 2rem;
+  }
+
+  .About {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .top {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .left,
+  .right,
+  .b1,
+  .b2 {
+    width: 85%;
+    height: 130px;
+  }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 480px) {
+  .heading {
+    font-size: 1.7rem;
+    margin-top: 30px;
+  }
+
+  .About {
+    width: 95%;
+    padding: 15px;
+  }
+
+  .left,
+  .right,
+  .b1,
+  .b2 {
+    width: 90%;
+    height: 120px;
+    font-size: 1.1rem;
+  }
+
+  .About h1 {
+    font-size: 1.5rem;
+  }
+
+  .About p {
+    font-size: 1rem;
+  }
+}
