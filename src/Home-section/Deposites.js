@@ -5,7 +5,8 @@ import Calculation from './Calculation';
 
 function Deposites() {
   const { userid } = useParams();
-  const bankdetails = data.find((eachdata) => eachdata.id == userid);
+  const userId = Number(userid);
+  const bankdetails = data.find((eachdata) => eachdata.id === userId);
 
   if (!bankdetails) {
     return (

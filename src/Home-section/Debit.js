@@ -9,8 +9,8 @@ function Debit() {
     <div>
       <h1>DEPOSITES</h1>
       <div className='depostie-section'>
-        {data.map((eachbank) => {
-         const{id,name,Fixed,Saving,Recurring,Certificate}=eachbank;
+  {data.map((eachbank) => {
+   const { id, name } = eachbank;
          return(
           <div className='data'>
          <Link to={`/debit/${id}`} key={id}>
