@@ -1,0 +1,16 @@
+{
+  "terminal.integrated.profiles.windows": {
+    "Git Bash (Program Files)": {
+      "path": "C:\\Program Files\\Git\\bin\\bash.exe",
+      "args": ["--login", "-i"]
+    },
+    "Git Bash (Program Files (x86))": {
+      "path": "C:\\Program Files (x86)\\Git\\bin\\bash.exe",
+      "args": ["--login", "-i"]
+    },
+    "Git Bash (usr bin)": {
+      "path": "C:\\Program Files\\Git\\usr\\bin\\bash.exe",
+      "args": ["--login", "-i"]
+    }
+  }
+}

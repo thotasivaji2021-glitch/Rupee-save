@@ -27,6 +27,8 @@ const InterestCalculator = () => {
     setTotalAmount((parseFloat(principal) + calculatedInterest).toFixed(2));
   };
 
+  
+
   const handleReset = () => {
     setPrincipal("");
     setRate("");

@@ -1,17 +1,19 @@
 import React from 'react';
 import './App.css';
-import Navbar from './Home-section/Navbar';
+import Navbar from './homesection/Navbar';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
-import Home from './Home-section/Home';
-import About from './Home-section/About';
-import Services from './Home-section/Services';
-import Terms from './Home-section/Terms';
-import Contact from './Home-section/Contact';
-import Footer from './Home-section/Footer';
-import Debit from './Home-section/Debit';
-import Loan from './Home-section/Loan';
-import Deposites from './Home-section/Deposites';
-import Loanview from './Home-section/Loanview';
+import Home from './homesection/Home';
+import About from './homesection/About';
+import Services from './homesection/Services';
+import Terms from './homesection/Terms';
+import Contact from './homesection/Contact';
+import Footer from './homesection/Footer';
+import Debit from './homesection/Debit';
+import Loan from './homesection/Loan';
+import Deposites from './homesection/Deposites';
+import Loanview from './homesection/Loanview';
+import Queries from './homesection/Queries';
+import Updates from './homesection/Updates';
 function App() {
   return (
     <div>
@@ -19,19 +21,19 @@ function App() {
         <Navbar />
         <Routes>
           <Route path='/' element={<Home />} />
-          <Route path='/debit' element={<Debit/>}/>
-          <Route path='/debit/:userid' element={<Deposites/>}/>
-          <Route path='/loans' element={<Loan/>}/>
-          <Route path='/loans/:userid' element={<Loanview/>}/>
+          <Route path='/debit' element={<Debit />} />
+          <Route path='/debit/:userid' element={<Deposites />} />
+          <Route path='/loans' element={<Loan />} />
+          <Route path='/loans/:userid' element={<Loanview />} />
           <Route path='/about' element={<About />} />
           <Route path='/services' element={<Services />} />
           <Route path='/terms' element={<Terms />} />
           <Route path='/contact' element={<Contact />} />
-         
-
+          <Route path='/Queries' element={<Queries />} />
+          <Route path='/Updates' element={<Updates />} />
         </Routes>
       </BrowserRouter>
-      <Footer/>
+      <Footer />
 
     </div>
   );
