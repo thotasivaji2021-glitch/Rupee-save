@@ -1,5 +1,4 @@
-export default
-[
+const data = [
     {
         "id":1,
          "name":"SBI(State bank of india)",
@@ -175,5 +174,7 @@ export default
          "gold":5,
          "Farming":4
 
-    },
+    }
 ]
+
+export default data;
